@@ -6,7 +6,7 @@ I’m an **Artificial Intelligence student** (3rd Semester) at the University of
 * 🤖 **Agentic AI:** Developing autonomous workflows and multi-agent systems.
 * 🚀 **RAG Pipelines:** Building custom [Retrieval-Augmented Generation APIs](PASTE_LINK_HERE) using **FastAPI** and **LangChain**.
 * 📊 **Automation:** Creating [Vision-to-Sheet](PASTE_LINK_HERE) pipelines and OCR tools to digitize manual business workflows.
-* 🛒 **SaaS Development:** Exploring the intersection of AI and software-as-a-service, including the [Menu Digitalizer](PASTE_LINK_HERE).
+* 🛒 **SaaS Development:** Exploring the intersection of AI and software-as-a-service, including the [Menu Digitalizer](https://smart-menu-rag-mhqn3jwqtsnmrq2yrcvbhc.streamlit.app/).
 
 ---
 
