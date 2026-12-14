@@ -7,7 +7,9 @@
 AI undergraduate interested in building useful things with Python, machine learning, and AI-powered applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-30283D?style=flat-square&logo=github&logoColor=white)](https://github.com/samiyashahzad)
-[![Contra](https://img.shields.io/badge/Contra-DCCCF5?style=flat-square&logo=contra&logoColor=30283D)](https://contra.com/samiya_shahzad_malik_ciym80nn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-DCCCF5?style=flat-square&logo=linkedin&logoColor=30283D)](https://www.linkedin.com/in/samiya-s-148a8529b/)
+[![Email](https://img.shields.io/badge/Email-F3D5DF?style=flat-square&logo=gmail&logoColor=30283D)](mailto:samiyashahzadmalik@gmail.com)
+[![Contra](https://img.shields.io/badge/Contra-E9DDF5?style=flat-square&logo=contra&logoColor=30283D)](https://contra.com/samiya_shahzad_malik_ciym80nn)
 
 </div>
 
@@ -47,8 +49,9 @@ AI undergraduate interested in building useful things with Python, machine learn
 
 ### Find me around the web
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-30283D?style=flat-square&logo=github&logoColor=white)](https://github.com/samiyashahzad)
-[![Contra](https://img.shields.io/badge/Contra-Connect%20with%20me-DCCCF5?style=flat-square&logo=contra&logoColor=30283D)](https://contra.com/samiya_shahzad_malik_ciym80nn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-30283D?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samiya-s-148a8529b/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-DCCCF5?style=flat-square&logo=gmail&logoColor=30283D)](mailto:samiyashahzadmalik@gmail.com)
+[![Contra](https://img.shields.io/badge/Contra-Connect%20with%20me-E9DDF5?style=flat-square&logo=contra&logoColor=30283D)](https://contra.com/samiya_shahzad_malik_ciym80nn)
 
 <br/>
 
