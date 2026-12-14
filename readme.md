@@ -1,47 +1,147 @@
-# 💫 About Me:
-Hi, I’m Samiya! 👋  
-I’m an **AI Engineer & Open Source Contributor** obsessed with moving past static pipelines and turning complex agentic architectures into functional, production-ready applications. I build in public, focus deeply on system design, and think in graphs and autonomous workflows.
-### 🛠️ What I’m Working On:
-* 🚀 **RAG Pipelines:** Building custom [Retrieval-Augmented Generation APIs](PASTE_LINK_HERE) using **FastAPI** and **LangChain**.
-* 📊 **Automation:** Creating [Vision-to-Sheet](PASTE_LINK_HERE) pipelines and OCR tools to digitize manual business workflows.
-* 🛒 **SaaS Development:** Exploring the intersection of AI and software-as-a-service, including the [Menu Digitalizer](https://smart-menu-rag-mhqn3jwqtsnmrq2yrcvbhc.streamlit.app/).
-* * 🤖 **Autonomous Agentic Workflows:** Designing multi-agent systems and state-managed graphs using frameworks like **LangGraph** to solve complex, non-linear problems.
-* 🗄️ **Snoah (Natural Language Data Entry Engine):** Moving away from rigid OCR to build an agentic, natural language interface that parses unstructured data and intelligently guides database state mutations.
-* 🚀 **Production RAG APIs:** Engineering highly optimized Retrieval-Augmented Generation pipelines using **FastAPI**, **LangChain**, and vector storage.
-* 📦 **Sovereign Local Agents:** Building local automation engines (like custom media classifiers using `yt-dlp` and local LLMs) to decouple workflows from commercial APIs.
+ <div align="center">
+
+# Hey, I'm Samiya! ✨
+
+### AI student • Python developer • Curious builder
+
+*I like taking ideas apart, understanding how they work, and building something useful out of them.*
+
+</div>
 
 ---
 
-# 💻 Tech Stack:
+## 🌱 A little about me
 
-### 🧠 AI & Data Science
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+I'm an Artificial Intelligence undergraduate who enjoys building practical applications and understanding the engineering behind them.
 
-### 🌐 Backend & Cloud
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+My interests have grown from traditional machine learning into backend development, LLM-powered applications, AI agents, and workflow automation.
 
-### 🛠️ Tools & Learning
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+I especially enjoy the part where things get interesting: handling unexpected inputs, figuring out why something breaks, testing different approaches, and making a system more reliable.
 
----
-
-### 🌱 Current Focus & Goals:
-* ❄️ **Open Source Contributions:** Spending my current engineering cycles contributing deeply to core AI frameworks (LangChain/LangGraph) and mastering advanced Git workflows.
-* 🔌 **Model Context Protocol (MCP):** Exploring open protocols to seamlessly connect LLMs to secure, local data sources.
-* 🏆 **Targeting GSoC 2027:** Actively aligning my open-source contributions toward elite foundations for the upcoming Google Summer of Code cycle.
+I'm still learning, still experimenting, and always looking for problems worth solving.
 
 ---
 
-# 📊 GitHub Stats:
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=samiyashahzad&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
-<img src="https://nirzak-streak-stats.vercel.app/?user=samiyashahzad&theme=dark&hide_border=false" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samiyashahzad&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-</p>
+## 🚀 Things I've been building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 LeadScout
+
+**AI-assisted lead scoring**
+
+A FastAPI application combining structured lead extraction with a separate scoring system.
+
+- Pydantic validation and fallback handling
+- LLM-assisted information extraction
+- Concurrency and rate-limit handling
+- Automated tests
+
+[Explore the repository →](https://github.com/samiyashahzad/lead-score-agent)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 Applied Search ML
+
+**Learning from ranking experiments**
+
+An applied machine learning project exploring search-ranking signals and model performance.
+
+- Feature engineering
+- Baseline and model comparisons
+- Client-aware evaluation
+- Data leakage investigation
+
+[Explore the repository →](https://github.com/samiyashahzad/applied-search-ml)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 CIRO
+
+**Stateful AI workflow automation**
+
+A LangGraph-based project exploring structured multi-step workflows.
+
+- Graph-based execution
+- State management
+- Structured execution payloads
+- Validation after actions
+
+[Explore the repository →](https://github.com/samiyashahzad/ciro-backend)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 UNMAPPED-PROTOCOL
+
+**Exploring connected AI workflows**
+
+A project exploring AI-driven workflows and Model Context Protocol integrations.
+
+Currently refining the implementation, dependencies, and architecture.
+
+[Explore the repository →](https://github.com/samiyashahzad/UNMAPPED-PROTOCOL)
+
+</td>
+</tr>
+</table>
+
+### 📊 Also on my workbench
+
+**ShopPulse** — A collaborative e-commerce analytics project built with Streamlit, exploring sales metrics, customer behaviour, and business insights.
+
+[Explore ShopPulse →](https://github.com/samiyashahzad/shop-pulse)
 
 ---
-<p align="center">
-<a href="https://visitcount.itsvg.in">
-  <img src="https://visitcount.itsvg.in/api?id=samiyashahzad&icon=0&color=0" />
-</a>
-</p>
+
+## 🛠️ My toolbox
+
+**Languages & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**AI & Application Development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+**Engineering & Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+---
+
+## 🔭 Currently exploring
+
+- Building reliable AI agents and automation workflows.
+- Getting better at backend architecture and API design.
+- Understanding evaluation and testing beyond whether a demo works.
+- Contributing to open-source projects and learning from other developers.
+
+---
+
+## 💬 A thought I keep coming back to
+
+> Building something is exciting. Understanding why it works — and what happens when it doesn't — is even better.
+
+<div align="center">
+
+### Thanks for stopping by! 🌷
+
+*Learning in public, one project at a time.*
+
+</div>
