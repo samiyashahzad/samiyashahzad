@@ -1,147 +1,59 @@
- <div align="center">
+<div align="center">
 
-# Hey, I'm Samiya! ✨
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DCCCF5,50:F3D5DF,100:F5F0E8&height=190&section=header&text=Samiya%20Shahzad&fontSize=42&fontColor=30283D&fontAlignY=42&desc=Artificial%20Intelligence%20%20%E2%80%A2%20%20Python%20%20%E2%80%A2%20%20Curious%20builder&descSize=15&descAlignY=65&descColor=554A62" width="100%" />
 
-### AI student • Python developer • Curious builder
+### Hello, world! ✿
 
-*I like taking ideas apart, understanding how they work, and building something useful out of them.*
+AI undergraduate interested in building useful things with Python, machine learning, and AI-powered applications.
+
+[![GitHub](https://img.shields.io/badge/GitHub-30283D?style=flat-square&logo=github&logoColor=white)](https://github.com/samiyashahzad)
+[![Contra](https://img.shields.io/badge/Contra-DCCCF5?style=flat-square&logo=contra&logoColor=30283D)](https://contra.com/samiya_shahzad_malik_ciym80nn)
 
 </div>
 
 ---
 
-## 🌱 A little about me
-
-I'm an Artificial Intelligence undergraduate who enjoys building practical applications and understanding the engineering behind them.
-
-My interests have grown from traditional machine learning into backend development, LLM-powered applications, AI agents, and workflow automation.
-
-I especially enjoy the part where things get interesting: handling unexpected inputs, figuring out why something breaks, testing different approaches, and making a system more reliable.
-
-I'm still learning, still experimenting, and always looking for problems worth solving.
-
----
-
-## 🚀 Things I've been building
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 LeadScout
-
-**AI-assisted lead scoring**
-
-A FastAPI application combining structured lead extraction with a separate scoring system.
-
-- Pydantic validation and fallback handling
-- LLM-assisted information extraction
-- Concurrency and rate-limit handling
-- Automated tests
-
-[Explore the repository →](https://github.com/samiyashahzad/lead-score-agent)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 Applied Search ML
-
-**Learning from ranking experiments**
-
-An applied machine learning project exploring search-ranking signals and model performance.
-
-- Feature engineering
-- Baseline and model comparisons
-- Client-aware evaluation
-- Data leakage investigation
-
-[Explore the repository →](https://github.com/samiyashahzad/applied-search-ml)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 CIRO
-
-**Stateful AI workflow automation**
-
-A LangGraph-based project exploring structured multi-step workflows.
-
-- Graph-based execution
-- State management
-- Structured execution payloads
-- Validation after actions
-
-[Explore the repository →](https://github.com/samiyashahzad/ciro-backend)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 UNMAPPED-PROTOCOL
-
-**Exploring connected AI workflows**
-
-A project exploring AI-driven workflows and Model Context Protocol integrations.
-
-Currently refining the implementation, dependencies, and architecture.
-
-[Explore the repository →](https://github.com/samiyashahzad/UNMAPPED-PROTOCOL)
-
-</td>
-</tr>
-</table>
-
-### 📊 Also on my workbench
-
-**ShopPulse** — A collaborative e-commerce analytics project built with Streamlit, exploring sales metrics, customer behaviour, and business insights.
-
-[Explore ShopPulse →](https://github.com/samiyashahzad/shop-pulse)
-
----
-
-## 🛠️ My toolbox
-
-**Languages & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**AI & Application Development**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-
-**Engineering & Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-
----
-
-## 🔭 Currently exploring
-
-- Building reliable AI agents and automation workflows.
-- Getting better at backend architecture and API design.
-- Understanding evaluation and testing beyond whether a demo works.
-- Contributing to open-source projects and learning from other developers.
-
----
-
-## 💬 A thought I keep coming back to
-
-> Building something is exciting. Understanding why it works — and what happens when it doesn't — is even better.
+## ✿ Technologies
 
 <div align="center">
 
-### Thanks for stopping by! 🌷
+<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,sklearn,pandas,numpy,postgres,git,github,vscode&perline=5" />
 
-*Learning in public, one project at a time.*
+<br/>
+
+<img src="https://img.shields.io/badge/LangGraph-E9DDF5?style=for-the-badge&logo=langchain&logoColor=554A62" />
+<img src="https://img.shields.io/badge/Pydantic-F3D5DF?style=for-the-badge&logo=pydantic&logoColor=554A62" />
+<img src="https://img.shields.io/badge/Streamlit-E9DDF5?style=for-the-badge&logo=streamlit&logoColor=554A62" />
+<img src="https://img.shields.io/badge/Pytest-F3D5DF?style=for-the-badge&logo=pytest&logoColor=554A62" />
+
+</div>
+
+---
+
+## ✧ GitHub activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samiyashahzad&bg_color=FFFAFC&color=554A62&line=C9A7E5&point=D98EAF&area=true&hide_border=true&custom_title=Contribution%20activity" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=samiyashahzad&show_icons=true&hide_border=true&bg_color=FFFAFC&title_color=554A62&text_color=554A62&icon_color=C28ACB&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samiyashahzad&layout=compact&hide_border=true&bg_color=FFFAFC&title_color=554A62&text_color=554A62" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Find me around the web
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-30283D?style=flat-square&logo=github&logoColor=white)](https://github.com/samiyashahzad)
+[![Contra](https://img.shields.io/badge/Contra-Connect%20with%20me-DCCCF5?style=flat-square&logo=contra&logoColor=30283D)](https://contra.com/samiya_shahzad_malik_ciym80nn)
+
+<br/>
+
+*Thanks for stopping by ♡*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F0E8,100:DCCCF5&height=90&section=footer" width="100%" />
 
 </div>
